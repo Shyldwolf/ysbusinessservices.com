@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy • Stubb</title>
+  <meta name="description" content="Privacy Policy for Stubb, a receipt-scanning expense tracker app by YS Business Services LLC." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="/assets/favicon/favicon.ico" sizes="any">
+  <link rel="canonical" href="https://ysbusinessservices.com/stubb-privacy.html" />
+</head>
+
+<body>
+  <div class="container">
+    <header class="nav">
+      <div class="brand">
+        <div><strong>Stubb — Privacy Policy</strong></div>
+      </div>
+    </header>
+
+    <section class="section card">
+      <h2>Privacy Policy — Stubb</h2>
+      <p>Last updated: August 24, 2026</p>
+
+      <p>Stubb is an expense-tracking app for freelancers and small business owners, published by YS Business Services LLC ("we," "us," "our"). This policy explains what information Stubb collects, how it's used, and your choices.</p>
+
+      <h3>1) Information We Collect</h3>
+      <ul class="list">
+        <li><strong>Account information:</strong> email address and, if you sign in with Google or Apple, the name and email associated with that account.</li>
+        <li><strong>Receipt images and PDFs</strong> you upload or photograph within the app.</li>
+        <li><strong>Expense data</strong> derived from your receipts (vendor, amount, date, category) — either extracted automatically or entered manually by you.</li>
+        <li><strong>Basic app usage data</strong> needed to operate the service (e.g., error logs), collected via Firebase.</li>
+      </ul>
+      <p>We do not collect or request access to your bank accounts, credit card numbers, or other financial accounts. Stubb works entirely from receipts you provide yourself.</p>
+
+      <h3>2) How We Use Your Information</h3>
+      <ul class="list">
+        <li>To provide the core service: storing your expenses, syncing them across your devices, and generating tax-time exports (CSV/PDF).</li>
+        <li>Receipt images are sent to Anthropic's Claude AI API for automated reading (vendor, amount, date, category extraction). This happens server-side; the extracted result is shown to you for review before anything is saved.</li>
+        <li>To manage your account and subscription.</li>
+        <li>To maintain and improve the app's reliability.</li>
+      </ul>
+      <p>We do not sell your personal information, and we do not use your data for advertising.</p>
+
+      <h3>3) Third-Party Services We Use</h3>
+      <ul class="list">
+        <li><strong>Firebase (Google):</strong> authentication, database (Firestore), and file storage for your receipts and expense data.</li>
+        <li><strong>Anthropic (Claude API):</strong> processes receipt images/PDFs to extract structured data. Images are sent for this specific purpose only.</li>
+        <li><strong>RevenueCat, Apple, and Google:</strong> handle subscription billing. Stubb does not receive or store your payment card details — these are handled entirely by Apple/Google's own payment systems.</li>
+      </ul>
+
+      <h3>4) Data Storage and Security</h3>
+      <p>Your data is stored in Firebase, isolated per account — no other user can access your expenses or receipts. Data is transmitted using encrypted connections (HTTPS).</p>
+
+      <h3>5) Your Choices</h3>
+      <ul class="list">
+        <li>You can delete individual expenses at any time within the app.</li>
+        <li>To delete your account and all associated data, email <a href="mailto:contact@ysbusinessservices.com">contact@ysbusinessservices.com</a> from your account's email address. We will confirm deletion within a reasonable time.</li>
+      </ul>
+
+      <h3>6) Children's Privacy</h3>
+      <p>Stubb is not directed at children under 13, and we do not knowingly collect information from children under 13.</p>
+
+      <h3>7) Changes to This Policy</h3>
+      <p>We may update this policy as the app evolves. Material changes will be reflected by updating the "Last updated" date above.</p>
+
+      <h3>8) Contact</h3>
+      <p>Questions about this policy or your data: <a href="mailto:contact@ysbusinessservices.com">contact@ysbusinessservices.com</a></p>
+    </section>
+
+    <footer class="footer footer-3col">
+      <div class="footer-left">
+        © <span id="y"></span> YS Business Services LLC — Stubb
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('y').textContent = new Date().getFullYear();
+    </script>
+  </div>
+</body>
+
+</html>
