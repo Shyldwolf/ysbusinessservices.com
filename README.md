@@ -20,5 +20,12 @@ Los formularios de `audit.html` y `contact.html` usan **Netlify Forms**. Además
 - Toggle de idioma EN/ES (`lang.js`)
 - Hosting: Netlify
 
+## Textos en dos idiomas
+Cada texto lleva `data-en` y `data-es`, y **el inglés va también escrito dentro de la etiqueta**, para que lo lean los buscadores y otras herramientas que no ejecutan JavaScript. Al cambiar un texto, cambia los tres:
+
+```html
+<h2 data-en="Services" data-es="Servicios">Services</h2>
+```
+
 ## Correr localmente
 Abre `index.html` en el navegador. Los formularios (Netlify Forms) y el webhook solo funcionan en el sitio desplegado, no en local.
