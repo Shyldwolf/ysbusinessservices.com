@@ -39,6 +39,8 @@ PAGES = {
         "Respuestas sobre la optimización de Google Business Profile, contabilidad básica, creación de empresas, pagos y qué necesitas para empezar."),
     "nationwide.html": ("todo-el-pais.html", "Google Business Profile a distancia en todo EE. UU. • YS Business Services",
         "Optimización de Google Business Profile, reseñas, CRM y apoyo para pequeños negocios en todo Estados Unidos. Servicio 100% remoto y en español."),
+    "content-studio.html": ("content-studio.html", "Redes sociales para pequeños negocios • YS Content Studio",
+        "Campañas para Facebook e Instagram en español e inglés, con imágenes de tu marca y publicaciones programadas. Nada sale sin tu aprobación. Para pequeños negocios."),
     "resources.html": ("recursos.html", f"Recursos para pequeños negocios • {NAME}",
         "Recursos gratis, guías prácticas y artículos para contratistas y pequeños negocios que quieren mejor presencia en línea, más clientes y sistemas más claros."),
     "resource-gbp-guide.html": ("guia-google-business-profile.html", "Guía de Google Business Profile para contratistas • YS Business Services",
@@ -81,7 +83,7 @@ LOOSE = {
     "United States": "Estados Unidos",
     f"Thank You • {NAME}": f"Gracias • {NAME}",
     "Don’t fill this out:": "No llenes este campo:",
-    **{t: t for t in (NAME, "Charlotte, NC", "Starter", "Growth", "Pro Systems", "EN", "ES", "©", "•")},
+    **{t: t for t in (NAME, "Charlotte, NC", "Starter", "Growth", "Pro Systems", "YS Content Studio", "EN", "ES", "©", "•")},
 }
 
 # datos para buscadores (JSON-LD)
@@ -108,6 +110,9 @@ JSONLD = {
     "Google Business Profile Optimization & Small Business Support": "Optimización de Google Business Profile y apoyo para pequeños negocios",
     "Remote Google Business Profile optimization, review systems, CRM setup, and small business support delivered by video call and screen share to businesses anywhere in the United States.":
         "Optimización de Google Business Profile, sistemas de reseñas, configuración de CRM y apoyo para pequeños negocios, a distancia, por videollamada y pantalla compartida, en todo Estados Unidos.",
+    "Social Media Content & Scheduling": "Contenido y programación de redes sociales",
+    "Social media campaigns for small businesses: posts in English and Spanish, images with your logo, scheduling on Facebook and Instagram, and daily texts for Facebook groups.":
+        "Campañas de redes sociales para pequeños negocios: publicaciones en español e inglés, imágenes con tu logo, programación en Facebook e Instagram y textos diarios para grupos de Facebook.",
 }
 JSONLD_TEXT_KEYS = {"description", "serviceType", "text"}
 

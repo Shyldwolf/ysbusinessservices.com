@@ -3,7 +3,7 @@
 Sitio estático multipágina para **YS Business Services LLC** (ysbusinessservices.com), construido en **HTML/CSS/JS puro**, con toggle de idioma (`lang.js`) y funnels de captura de leads conectados al CRM de [ys-agency-os](https://github.com/Shyldwolf/-ys-agency-os).
 
 ## Páginas
-- **Principales:** Home, Services, About, Our Story (antes "Testimonials"), FAQs, Contact, Nationwide (servicio remoto), Privacy, Terms
+- **Principales:** Home, Services, About, Our Story (antes "Testimonials"), FAQs, Contact, Nationwide (servicio remoto), Content Studio (campañas para redes sociales), Privacy, Terms
 - **Recursos:** Resources, Resource GBP Guide, Resource Checklist, Article — Get More Calls From Google
 - **Funnels de conversión:** Audit (auditoría gratis de Google Business Profile), con sus páginas de agradecimiento (`thanks.html`, `thanks-audit.html`, `thanks-guide.html`)
 
