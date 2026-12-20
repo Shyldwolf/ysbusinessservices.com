@@ -36,6 +36,23 @@ document.addEventListener("DOMContentLoaded", () => {
     return browserLang.toLowerCase().startsWith("es") ? "es" : "en";
   }
 
+  // Dirección de esta misma página en el otro idioma (las legales no tienen).
+  const toggle = document.querySelector(".lang-toggle");
+  const otherPage = toggle && toggle.dataset.other;
+
+  function goToOtherPage(lang) {
+    localStorage.setItem("siteLang", lang);
+    window.location.href = otherPage;
+  }
+
+  // Las páginas de /es/ ya vienen escritas en español: no hay textos que cambiar.
+  if (document.documentElement.lang === "es") {
+    localStorage.setItem("siteLang", "es");
+    if (btnEs) btnEs.classList.add("active");
+    if (btnEn) btnEn.addEventListener("click", () => goToOtherPage("en"));
+    return;
+  }
+
   const initialLang = getPreferredLanguage();
   applyLanguage(initialLang);
 
@@ -44,6 +61,6 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   if (btnEs) {
-    btnEs.addEventListener("click", () => applyLanguage("es"));
+    btnEs.addEventListener("click", () => (otherPage ? goToOtherPage("es") : applyLanguage("es")));
   }
 });

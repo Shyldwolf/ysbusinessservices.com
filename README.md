@@ -27,5 +27,18 @@ Cada texto lleva `data-en` y `data-es`, y **el inglés va también escrito dentr
 <h2 data-en="Services" data-es="Servicios">Services</h2>
 ```
 
+### Páginas en español (`es/`)
+Cada página en inglés (menos Privacy, Terms y las de Stubb) tiene su versión en español con dirección propia, por ejemplo `services.html` → `/es/servicios`. Se generan con un script y **no se editan a mano**:
+
+```bash
+python3 scripts/paginas_es.py          # después de cambiar cualquier texto, enlace o diseño
+python3 scripts/paginas_es.py --check  # avisa si es/ no está al día
+```
+
+- Los textos salen de `data-es`. Los títulos, descripciones, `alt` y datos para buscadores en español están en el script, que se detiene si falta una traducción.
+- Al agregar una página: súmala a `PAGES` en el script, pon `data-other` en su botón de idioma, los tres `hreflang` en la cabecera y su dirección en español en `sitemap.xml`.
+- Los `name` y `value` de los formularios son iguales en los dos idiomas, porque el CRM los lee.
+- El botón EN/ES lleva a la misma página en el otro idioma. En las páginas sin versión en español cambia los textos ahí mismo.
+
 ## Correr localmente
-Abre `index.html` en el navegador. Los formularios (Netlify Forms) y el webhook solo funcionan en el sitio desplegado, no en local.
+Ejecuta `python3 -m http.server` en esta carpeta y abre `http://localhost:8000`. Los formularios (Netlify Forms) y el webhook solo funcionan en el sitio desplegado, no en local.
