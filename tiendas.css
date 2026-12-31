@@ -1,0 +1,54 @@
+/* Portada de tiendas: usa los colores, tarjetas y botones de styles.css, con letra más grande para leer en el celular. */
+.tiendas .hero p, .tiendas .section p, .tiendas .list { font-size: 18px; color: #d3dcf5; }
+.tiendas .section h2 { font-size: 30px; line-height: 1.2; }
+.tiendas .section h3 { font-size: 20px; }
+.tiendas .badge { font-size: 15px; }
+.tiendas .kpi { font-size: 15px; }
+.tiendas .botones { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.tiendas .botones .btn { font-size: 16px; padding: 15px 20px; min-height: 48px; white-space: normal; text-align: center; }
+.tiendas button.btn { cursor: pointer; font-family: inherit; }
+
+/* Los dibujos van sobre papel claro, igual que en Facebook. */
+.tiendas .hero-image img, .tiendas .ayuda img { background: #fff9eb; border-radius: var(--radius2); }
+.tiendas .hero-image img { width: 100%; max-width: 480px; }
+.tiendas .hero-split { align-items: center; }
+.tiendas .kpi { margin-bottom: 14px; }
+.tiendas .ayuda img { display: block; width: 100%; height: auto; margin-bottom: 14px; }
+.tiendas .who-we-help-image { flex: 0 1 360px; }
+.tiendas .who-we-help-image img { width: 100%; }
+.tiendas .ojo { border-left: 4px solid #ed702f; padding-left: 14px; }
+.tiendas .section .nota { font-size: 15px; color: var(--muted); }
+.tiendas .nota a { text-decoration: underline; text-underline-offset: 3px; }
+
+.tiendas .atiende { display: flex; gap: 24px; align-items: center; }
+.tiendas .atiende img { flex: 0 0 auto; width: 130px; height: 130px; object-fit: contain; }
+.tiendas .contratistas { display: flex; gap: 14px; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+.tiendas .contratistas p { margin: 0; }
+.tiendas .contratistas .btn { font-size: 15px; white-space: normal; }
+
+.tiendas form .grid { margin-top: 0; }
+.tiendas form .card > label { display: block; font-weight: 700; font-size: 17px; margin-bottom: 8px; }
+.tiendas form input:not([type=checkbox]):not([type=hidden]), .tiendas form select {
+  width: 100%; padding: 14px; font: inherit; font-size: 17px; border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, .28); background: rgba(255, 255, 255, .08); color: var(--text);
+}
+.tiendas form label span { font-weight: 400; font-size: 15px; line-height: 1.5; }
+
+.solo-en { margin: 0 0 6px; text-align: center; font-weight: 700; }
+.solo-en a { text-decoration: underline; text-underline-offset: 4px; }
+html[lang="es"] .solo-en { display: none; }
+
+.wa {
+  position: fixed; right: 16px; bottom: 16px; z-index: 60; padding: 15px 22px; border-radius: 999px;
+  background: #0b7a4b; color: #fff; font-weight: 900; font-size: 17px; box-shadow: 0 10px 26px rgba(0, 0, 0, .45);
+}
+.tiendas .footer { padding-bottom: 76px; }
+
+@media (max-width: 780px) {
+  .tiendas .hero h1 { font-size: 36px; }
+  .tiendas .section h2 { font-size: 26px; }
+  .tiendas .grid > .card { grid-column: 1 / -1 !important; }
+  .tiendas .botones .btn { width: 100%; }
+  .tiendas .who-we-help-image { flex: none; width: 100%; max-width: 340px; margin: 0 auto; }
+  .tiendas .atiende { flex-direction: column; align-items: flex-start; }
+}

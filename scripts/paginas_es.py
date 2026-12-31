@@ -23,8 +23,10 @@ NAME = "YS Business Services LLC"
 
 # página en inglés: (página en español, título, descripción)
 PAGES = {
-    "index.html": ("index.html", "Optimización de Google Business Profile en Charlotte, NC",
-        f"{NAME} ayuda a negocios de Charlotte, NC a recibir más llamadas con optimización de Google Business Profile, reseñas y CRM. Auditoría gratis y atención en español."),
+    "index.html": ("index.html", "Ayuda en español para tiendas latinas de NC y SC | YS",
+        "Tiendas mexicanas y latinas de Carolina del Norte y del Sur: lista de EBT gratis y revisión gratis de su perfil de Google. En español y por WhatsApp."),
+    "contractors.html": ("contratistas.html", "Google Business Profile para contratistas en Charlotte, NC",
+        f"{NAME} ayuda a contratistas de Charlotte, NC a recibir más llamadas con optimización de Google Business Profile, reseñas y CRM. Auditoría gratis y atención en español."),
     "services.html": ("servicios.html", "Servicios para contratistas y negocios en Charlotte, NC",
         "Google Business Profile, reseñas, CRM, páginas web, contabilidad básica y apoyo para crear tu empresa. Para contratistas y pequeños negocios de Charlotte, NC, en español."),
     "audit.html": ("auditoria-gratis.html", "Auditoría gratis de tu perfil de Google • YS Business Services",
@@ -76,6 +78,11 @@ ATTRS = {
     "Audit request confirmation illustration": "Ilustración de confirmación de la auditoría",
     "Guide purchase and download illustration": "Ilustración de la compra y descarga de la guía",
     "Social media links": "Enlaces a redes sociales",
+    "Drawing of a Latino grocery store": "Dibujo de una tienda latina",
+    "EBT checklist in Spanish": "Lista de EBT en español",
+    "Drawing of a phone showing a store": "Dibujo de un teléfono que muestra una tienda",
+    "Drawing of a review with stars": "Dibujo de una reseña con estrellas",
+    "Drawing of a crate with groceries": "Dibujo de una caja con alimentos",
 }
 
 # textos sin data-es; los que valen igual en los dos idiomas van con su mismo texto
@@ -88,6 +95,23 @@ LOOSE = {
 
 # datos para buscadores (JSON-LD)
 JSONLD = {
+    "YS Business Services LLC helps Latino grocery stores in North Carolina and South Carolina get ready for the SNAP stocking deadline and get found on Google. It also supports contractors and small businesses. Remote service in Spanish and English.":
+        "YS Business Services LLC ayuda a tiendas latinas de Carolina del Norte y Carolina del Sur a prepararse para la fecha de inventario de SNAP y a que las encuentren en Google. También atiende a contratistas y pequeños negocios. Servicio a distancia, en español e inglés.",
+    "How much does it cost?": "¿Cuánto cuesta?",
+    "The checklist and the first review are free. If you want us to do the work afterwards, the price depends on what your store needs. You get it in writing before we start.":
+        "La lista y la primera revisión son gratis. Si después quiere que hagamos el trabajo, el precio depende de lo que necesite su tienda. Se lo damos por escrito antes de empezar.",
+    "Do you come to my store?": "¿Vienen a mi tienda?",
+    "No. We help stores in North Carolina and South Carolina remotely, by phone, WhatsApp and video call.":
+        "No. Atendemos a distancia a tiendas de Carolina del Norte y Carolina del Sur, por teléfono, WhatsApp y videollamada.",
+    "Can you get my store approved for EBT?": "¿Ustedes sacan el permiso de EBT?",
+    "No. Only the USDA gives that approval. We explain the requirements to you in Spanish.":
+        "No. Ese permiso lo da el USDA. Nosotros le explicamos los requisitos en español.",
+    "Does the checklist apply to my butcher shop?": "¿La lista también aplica a mi carnicería?",
+    "It depends. Specialty stores, such as some butcher shops, can qualify through their sales instead of their inventory. Check with the USDA which way your store was approved.":
+        "Depende. Las tiendas especializadas, como algunas carnicerías, pueden calificar por sus ventas y no por su inventario. Confirme con el USDA por cuál vía aprobaron la suya.",
+    "Do I have to sign anything for the Google review?": "¿Tengo que firmar algo para la revisión de Google?",
+    "No. We only need the name of your store and the city.":
+        "No. Solo necesitamos el nombre de su tienda y la ciudad.",
     f"{NAME} helps contractors and small businesses in North Carolina with Google Business Profile optimization, review management, CRM setup, business formation support, and bookkeeping/QuickBooks support.":
         f"{NAME} ayuda a contratistas y pequeños negocios de Carolina del Norte con optimización de Google Business Profile, manejo de reseñas, configuración de CRM, apoyo en formación de empresas y contabilidad básica/QuickBooks.",
     "Do you provide legal or tax advice?": "¿Ofrecen asesoría legal o fiscal?",
